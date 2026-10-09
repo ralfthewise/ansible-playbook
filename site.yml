@@ -15,7 +15,7 @@
     - {role: install_packages, tags: ['packages']}
     - {role: git, tags: ['git']}
     - {role: java, tags: ['java']}
-    - {role: golang, tags: ['go', 'golang']}
+    # - {role: golang, tags: ['go', 'golang']}
     # - {role: rvm, tags: ['rvm']}
     - {role: rbenv, tags: ['rbenv']}
     - {role: nodejs, tags: ['nodejs', 'node']}
@@ -26,25 +26,25 @@
     # - {role: docker, tags: ['docker']}
     # - {role: k8s, tags: ['k8s', 'kubernetes']}
     - {role: google_chrome, tags: ['chrome']}
-    #- hipchat
+    # - hipchat
     - {role: user_config, tags: ['user_config']}
-    #- lilyterm
+    # - lilyterm
     - {role: ubuntu_config, tags: ['ubuntu_config']}
     - {role: virtualbox, tags: ['virtualbox']}
-    #- {role: vagrant, tags: ['vagrant']}
-    #- {role: packer, tags: ['packer']}
-    #- {role: terraform, tags: ['terraform']}
-    #- {role: mkusb, tags: ['mkusb']} #better usb startup disk creator: https://help.ubuntu.com/community/mkusb
-    #- {role: caffeine, tags: ['caffeine']}
-    #- {role: xbindkeys, tags: ['xbindkeys']}
-    #- {role: indicator-multiload, tags: ['indicator-multiload']}
-    #- {role: yubikey, tags: ['yubikey']}
-    - {role: remmina, tags: ['remmina']}
-    #- {role: seafile-client, tags: ['seafile-client']}
+    # - {role: vagrant, tags: ['vagrant']}
+    # - {role: packer, tags: ['packer']}
+    # - {role: terraform, tags: ['terraform']}
+    # - {role: mkusb, tags: ['mkusb']} #better usb startup disk creator: https://help.ubuntu.com/community/mkusb
+    # - {role: caffeine, tags: ['caffeine']}
+    # - {role: xbindkeys, tags: ['xbindkeys']}
+    # - {role: indicator-multiload, tags: ['indicator-multiload']}
+    # - {role: yubikey, tags: ['yubikey']}
+    # - {role: remmina, tags: ['remmina']}
+    # - {role: seafile-client, tags: ['seafile-client']}
     - {role: generic_colorizer, tags: ['grc']}
     - {role: autofs_client, tags: ['autofs_client']}
     - {role: reinstall_os, tags: ['reinstall_os']}
-    #- {role: updf, tags: ['updf']}
+    # - {role: updf, tags: ['updf']}
 
 - name: Ping hosts
   hosts: ping
