@@ -62,6 +62,7 @@
     - vlc
     - wget
     - whois
+    - wl-clipboard
     - x11vnc
     - xdotool
     - xmlsec1
