@@ -64,3 +64,15 @@
     dest: ~/.bashrc
     regexp: ^export PS1=.*
     line: export PS1='[\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]$(__git_ps1 " (%s)")]\$ '
+
+- name: Create ~/.local/bin
+  file: path=~/.local/bin state=directory mode=0755
+
+- name: Install sudo askpass helper (graphical password prompt for sudo -A)
+  copy: src=roles/user_config/files/sudo-askpass dest=~/.local/bin/sudo-askpass mode=0755
+
+- name: Set SUDO_ASKPASS
+  lineinfile:
+    dest: ~/.bashrc
+    regexp: ^export SUDO_ASKPASS=.*
+    line: export SUDO_ASKPASS="$HOME/.local/bin/sudo-askpass"
