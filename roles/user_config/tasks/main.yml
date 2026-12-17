@@ -38,11 +38,11 @@
 - name: Export HISTFILESIZE HISTSIZE HISTTIMEFORMAT
   lineinfile: dest=~/.bashrc line='export HISTFILESIZE HISTSIZE HISTTIMEFORMAT'
 
-- name: Add ~/.local/bin to PATH
+- name: Update our PATH
   lineinfile:
     dest: ~/.bashrc
-    regexp: '^export PATH="\$PATH:\$HOME/\.local/bin"$'
-    line: 'export PATH="$PATH:$HOME/.local/bin"'
+    regexp: '^export PATH="\$PATH:\$HOME/.*$'
+    line: 'export PATH="$PATH:$HOME/bin:$HOME/.local/bin"'
 
 - name: Create screen config
   copy: src=roles/user_config/files/screenrc dest=~/.screenrc mode=0600
